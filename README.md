@@ -1,9 +1,9 @@
 <!-- Bannière -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&section=header&text=Danielle%20Kwekem&fontSize=52&fontColor=F5E6D3&fontAlignY=38&color=0:3E2723,50:6D4C41,100:C69C6D&animation=fadeIn&desc=DevOps%20%C2%B7%20Power%20Platform%20%C2%B7%20Cloud%20Architect&descSize=18&descAlignY=60" />
 
-<!-- Texte animé -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=C69C6D&center=true&vCenter=true&width=640&lines=%C3%89tudiante+DevOps+%E2%98%95;Alternante+Power+Platform;Autodidacte+Architecte+Cloud;J'automatise+tout+ce+qui+peut+l'%C3%AAtre" />
+  <b>☕ Étudiante DevOps · Alternante Power Platform · Autodidacte Architecte Cloud</b><br>
+  <i>J'automatise tout ce qui peut l'être.</i>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 ## ☕ À propos de moi
 
 ```yaml
-nom:        "[Prénom]"
+nom:        "Danielle Kwekem"
 formation:  "[Ta formation] @ [École]"
 alternance: "Power Platform @ [Entreprise]"
 passion:    ["Cloud Architecture", "Infrastructure as Code", "CI/CD"]
@@ -52,101 +52,6 @@ devise:     "Automatiser ce qui peut l'être, documenter ce qui compte."
 <tr>
 <td><b>⚡ Power Platform</b></td>
 <td>
-  <img src="https://img.shields.io/badge/Power_Apps-C69C6D?style=for-the-badge&logo=powerapps&logoColor=3E2723" />
-  <img src="https://img.shields.io/badge/Power_Automate-C69C6D?style=for-the-badge&logo=powerautomate&logoColor=3E2723" />
-  <img src="https://img.shields.io/badge/Power_BI-C69C6D?style=for-the-badge&logo=powerbi&logoColor=3E2723" />
-</td>
-</tr>
-<tr>
-<td><b>💻 Scripting & OS</b></td>
-<td>
-  <img src="https://img.shields.io/badge/Python-6D4C41?style=for-the-badge&logo=python&logoColor=F5E6D3" />
-  <img src="https://img.shields.io/badge/Bash-8D6E63?style=for-the-badge&logo=gnubash&logoColor=F5E6D3" />
-  <img src="https://img.shields.io/badge/PowerShell-6D4C41?style=for-the-badge&logo=powershell&logoColor=F5E6D3" />
-  <img src="https://img.shields.io/badge/Linux-8D6E63?style=for-the-badge&logo=linux&logoColor=F5E6D3" />
-</td>
-</tr>
-</table>
-
----
-
-## 🚀 Projets à la une
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🏗️ azure-landing-zone
-Landing zone Azure hub & spoke, policies et RBAC, 100 % en IaC.<br>
-`Terraform` `Azure`<br>
-[→ Voir le dépôt](https://github.com/TON-PSEUDO/azure-landing-zone)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔄 ci-cd-pipeline-demo
-Build, tests, scan de sécurité et déploiement automatisés.<br>
-`GitHub Actions` `Docker`<br>
-[→ Voir le dépôt](https://github.com/TON-PSEUDO/ci-cd-pipeline-demo)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⚡ power-automate-governance
-Inventaire et alertes de gouvernance Power Platform.<br>
-`Power Automate` `PowerShell`<br>
-[→ Voir le dépôt](https://github.com/TON-PSEUDO/power-automate-governance)
-
-</td>
-<td width="50%" valign="top">
-
-### 🧪 homelab-k8s
-Homelab Kubernetes documenté : GitOps et monitoring.<br>
-`K3s` `ArgoCD` `Grafana`<br>
-[→ Voir le dépôt](https://github.com/TON-PSEUDO/homelab-k8s)
-
-</td>
-</tr>
-</table>
-
----
-
-## 🏅 Certifications
-
-![PL-900](https://img.shields.io/badge/PL--900-Power_Platform_Fundamentals-C69C6D?style=flat-square&logo=microsoft&logoColor=3E2723)
-![AZ-900](https://img.shields.io/badge/AZ--900-Azure_Fundamentals-C69C6D?style=flat-square&logo=microsoftazure&logoColor=3E2723)
-![AZ-104](https://img.shields.io/badge/AZ--104-en_préparation-8D6E63?style=flat-square&logo=microsoftazure&logoColor=F5E6D3)
-![Terraform](https://img.shields.io/badge/Terraform_Associate-en_préparation-8D6E63?style=flat-square&logo=terraform&logoColor=F5E6D3)
-
----
-
-## 📊 Stats GitHub
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=TON-PSEUDO&show_icons=true&hide_border=false&bg_color=3E2723&title_color=D7B899&text_color=F5E6D3&icon_color=C69C6D&border_color=6D4C41&border_radius=12" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TON-PSEUDO&layout=compact&bg_color=3E2723&title_color=D7B899&text_color=F5E6D3&border_color=6D4C41&border_radius=12" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=TON-PSEUDO&background=3E2723&ring=C69C6D&fire=D7B899&currStreakNum=F5E6D3&sideNums=F5E6D3&currStreakLabel=D7B899&sideLabels=D7B899&dates=A1887F&stroke=6D4C41&border=6D4C41&borderRadius=12" />
-</p>
-
-<!-- Pied de page -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:C69C6D,50:6D4C41,100:3E2723" />
-
-
-
-<!-- Bannière -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&section=header&text=Salut%2C%20moi%20c'est%20%5BPr%C3%A9nom%5D&fontSize=42&fontColor=F5E6D3&fontAlignY=38&color=0:3E2723,50:6D4C41,100:C69C6D&animation=fadeIn&desc=DevOps%20%C2%B7%20Power%20Platform%20%C2%B7%20Cloud%20Architect&descSize=18&descAlignY=60" />
-
-<!-- Texte animé -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=C69C6D&center=true&vCenter=true&width=640&lines=%C3%89tudiante+DevOps+%E2%98%95;Alternante+Power+Platform;Autodidacte+Architecte+Cloud;J'automatise+tout+ce+qui+peut+l'%C3%AAtre" />
-</p>
-
-<div align="center">
 
 # 👋 
 
