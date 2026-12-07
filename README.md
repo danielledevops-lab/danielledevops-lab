@@ -91,20 +91,22 @@ danielle = {
   <img src="https://img.shields.io/badge/Git-6D4C41?style=for-the-badge&logo=git&logoColor=F5E6D3" />
   <img src="https://img.shields.io/badge/GitHub-8D6E63?style=for-the-badge&logo=github&logoColor=F5E6D3" />
   <img src="https://img.shields.io/badge/GitHub_Actions-6D4C41?style=for-the-badge&logo=githubactions&logoColor=F5E6D3" />
-  <img src="https://img.shields.io/badge/Azure_DevOps-8D6E63?style=for-the-badge&logo=azuredevops&logoColor=F5E6D3" />
-  <img src="https://img.shields.io/badge/ArgoCD-6D4C41?style=for-the-badge&logo=argo&logoColor=F5E6D3" />
-  <img src="https://img.shields.io/badge/Grafana-8D6E63?style=for-the-badge&logo=grafana&logoColor=F5E6D3" />
-  <img src="https://img.shields.io/badge/Prometheus-6D4C41?style=for-the-badge&logo=prometheus&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/Jenkins-8D6E63?style=for-the-badge&logo=jenkins&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/Azure_DevOps-6D4C41?style=for-the-badge&logo=azuredevops&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/ArgoCD-8D6E63?style=for-the-badge&logo=argo&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/Grafana-6D4C41?style=for-the-badge&logo=grafana&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/Prometheus-8D6E63?style=for-the-badge&logo=prometheus&logoColor=F5E6D3" />
 </td>
 </tr>
 <tr>
 <td width="24%"><b>💻 Programming</b></td>
 <td width="76%">
   <img src="https://img.shields.io/badge/Python-6D4C41?style=for-the-badge&logo=python&logoColor=F5E6D3" />
-  <img src="https://img.shields.io/badge/Bash-8D6E63?style=for-the-badge&logo=gnubash&logoColor=F5E6D3" />
-  <img src="https://img.shields.io/badge/PowerShell-6D4C41?style=for-the-badge&logo=powershell&logoColor=F5E6D3" />
-  <img src="https://img.shields.io/badge/YAML-8D6E63?style=for-the-badge&logo=yaml&logoColor=F5E6D3" />
-  <img src="https://img.shields.io/badge/SQL-6D4C41?style=for-the-badge&logo=postgresql&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/Go-8D6E63?style=for-the-badge&logo=go&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/Bash-6D4C41?style=for-the-badge&logo=gnubash&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/PowerShell-8D6E63?style=for-the-badge&logo=powershell&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/YAML-6D4C41?style=for-the-badge&logo=yaml&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/SQL-8D6E63?style=for-the-badge&logo=postgresql&logoColor=F5E6D3" />
 </td>
 </tr>
 </table>
