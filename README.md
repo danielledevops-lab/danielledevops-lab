@@ -58,8 +58,7 @@ danielle = {
     "objectif": "Devenir architecte Cloud"
 }
 ```
-
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:3E2723,100:C69C6D" />
 ## 🪵 `$ ls Stack & compétences/`
 
 <table width="100%">
