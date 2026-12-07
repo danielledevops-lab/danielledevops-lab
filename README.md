@@ -30,17 +30,17 @@ devise:     "Automatiser ce qui peut l'être, documenter ce qui compte."
 
 ## 🪵 Stack & compétences
 
-<table>
+<table width="100%">
 <tr>
-<td><b>☁️ Cloud</b></td>
-<td>
+<td width="22%"><b>☁️ Cloud</b></td>
+<td width="78%">
   <img src="https://img.shields.io/badge/Azure-6D4C41?style=for-the-badge&logo=microsoftazure&logoColor=F5E6D3" />
   <img src="https://img.shields.io/badge/AWS-8D6E63?style=for-the-badge&logo=amazonaws&logoColor=F5E6D3" />
 </td>
 </tr>
 <tr>
-<td><b>⚙️ DevOps & IaC</b></td>
-<td>
+<td width="22%"><b>⚙️ DevOps & IaC</b></td>
+<td width="78%">
   <img src="https://img.shields.io/badge/Terraform-6D4C41?style=for-the-badge&logo=terraform&logoColor=F5E6D3" />
   <img src="https://img.shields.io/badge/Docker-8D6E63?style=for-the-badge&logo=docker&logoColor=F5E6D3" />
   <img src="https://img.shields.io/badge/Kubernetes-6D4C41?style=for-the-badge&logo=kubernetes&logoColor=F5E6D3" />
@@ -50,8 +50,9 @@ devise:     "Automatiser ce qui peut l'être, documenter ce qui compte."
 </td>
 </tr>
 <tr>
-<td><b>⚡ Power Platform</b></td>
-<td>
+<td width="22%"><b>⚡ Power Platform</b></td>
+<td width="78%">
+  <img src="https://img.shields.io/badge/Power_Apps-C69C6D?style=for-the-badge&logo=powerapps&logoColor=3E2723" />
 
 # 👋 
 
