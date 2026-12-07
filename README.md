@@ -1,3 +1,11 @@
+<!-- Bannière -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&section=header&text=Salut%2C%20moi%20c'est%20%5BPr%C3%A9nom%5D&fontSize=42&fontColor=F5E6D3&fontAlignY=38&color=0:3E2723,50:6D4C41,100:C69C6D&animation=fadeIn&desc=DevOps%20%C2%B7%20Power%20Platform%20%C2%B7%20Cloud%20Architect&descSize=18&descAlignY=60" />
+
+<!-- Texte animé -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=C69C6D&center=true&vCenter=true&width=640&lines=%C3%89tudiante+DevOps+%E2%98%95;Alternante+Power+Platform;Autodidacte+Architecte+Cloud;J'automatise+tout+ce+qui+peut+l'%C3%AAtre" />
+</p>
+
 <div align="center">
 
 # 👋 Salut tout le monde, je suis Danielle KWEKEM
