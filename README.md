@@ -77,7 +77,7 @@ danielle = {
 </td>
 </tr>
 <tr>
-<td width="24%"><b>⚡ Development and Automation</b></td>
+<td width="24%"><b>⚡ Power Platform</b></td>
 <td width="76%">
   <img src="https://img.shields.io/badge/Power_Apps-C69C6D?style=for-the-badge&logo=powerapps&logoColor=3E2723" />
   <img src="https://img.shields.io/badge/Power_Automate-C69C6D?style=for-the-badge&logo=powerautomate&logoColor=3E2723" />
