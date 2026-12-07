@@ -212,7 +212,7 @@ Cluster Kubernetes personnel piloté en **GitOps** (ArgoCD), avec monitoring Pro
 </p>
 
 <p align="center">
-  <sub>☕ Fait avec du café et beaucoup de <code>terraform apply</code></sub>
+  <sub>☕ Fait avec du café et beaucoup de <code>d'humour</code></sub>
 </p>
 
 <!-- Pied de page -->
