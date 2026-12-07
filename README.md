@@ -113,7 +113,6 @@ danielle = {
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:3E2723,100:C69C6D" />
 
 ## 🚀 Quelques projets
-## htr
 <table>
 <tr>
 <td width="50%" valign="top">
