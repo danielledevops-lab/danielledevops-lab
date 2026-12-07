@@ -1,28 +1,16 @@
 <div align="center">
 
-# Salut tout le monde 👋,  je suis Danielle KWEKEM
+# 👋 Salut tout le monde, je suis Danielle KWEKEM
 
-### DevOps Junior· Powerplatform · cloud arichectete
+### Ingénieure DevOps junior | Développeuse Power Platform | Future architecte Cloud
 
+<p align="center">   Passionnée par les technologies Cloud, l'automatisation des processus et le développement de solutions évolutives. \</p>
 
 <p align="center">
-Building scalable web applications and exploring low-level systems.
+  <a href="https://www.linkedin.com/in/danielle-kwekem-3a9512225"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:daniellekwekem271@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://ton-portfolio.fr"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 </p>
-
-
-<div align="center">
-
-<a href="https://danielledevops-lab.github.io/portfolio-cloud-devops/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=vercel"/>
-</a>
-
-<a href="mailto:daniellekwekem271@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="https://www.linkedin.com/in/danielle-kwekem-3a9512225">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-</a>
 
 </div>
 
