@@ -12,7 +12,7 @@ Building scalable web applications and exploring low-level systems.
 
 <div align="center">
 
-<a href="https://my-cv-desktop.vercel.app">
+<a href="https://danielledevops-lab.github.io/portfolio-cloud-devops/">
 <img src="https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=vercel"/>
 </a>
 
