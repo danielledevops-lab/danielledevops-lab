@@ -16,14 +16,47 @@
 
 ## ☕ À propos de moi
 
-```yaml
-nom:        "Danielle Kwekem"
-formation:  "[Ta formation] @ [École]"
-alternance: "Power Platform @ [Entreprise]"
-passion:    ["Cloud Architecture", "Infrastructure as Code", "CI/CD"]
-en_cours:   ["Kubernetes", "Terraform avancé", "GitOps"]
-recherche:  "Alternance / stage / 1er poste DevOps & Cloud Engineer"
-devise:     "Automatiser ce qui peut l'être, documenter ce qui compte."
+```python
+danielle = {
+    "nom": "Danielle KWEKEM",
+
+    "formation": (
+        "Ingénieure généraliste, actuellement en Mastère "
+        "DevOps, Cloud et Infrastructure"
+    ),
+
+    "poste_actuel": "Alternante développeuse Power Platform",
+
+    "description": (
+        "Passionnée par les nouvelles technologies, le Cloud et "
+        "l'automatisation, je m'intéresse à la conception, au "
+        "déploiement et à l'amélioration des infrastructures "
+        "informatiques. J'aime apprendre, relever des défis "
+        "techniques et développer des solutions fiables, "
+        "sécurisées et évolutives."
+    ),
+
+    "centres_d_interet": [
+        "Architecture logicielle et Cloud",
+        "DevOps et intégration continue (CI/CD)",
+        "Automatisation des processus",
+        "Infrastructure informatique"
+    ],
+
+    "apprentissage_actuel": [
+        "Technologies Cloud",
+        "Docker et Kubernetes",
+        "Terraform",
+        "Pipelines CI/CD",
+        "Microsoft Power Platform"
+    ],
+
+    "opportunites_recherchees": (
+        "Opportunités en DevOps, Cloud et Power Platform"
+    ),
+
+    "objectif": "Devenir architecte Cloud"
+}
 ```
 
 ---
