@@ -65,27 +65,46 @@ danielle = {
 
 <table width="100%">
 <tr>
-<td width="22%"><b>☁️ Cloud</b></td>
-<td width="78%">
+<td width="24%"><b>☁️ Cloud, DevOps and Infrastructure</b></td>
+<td width="76%">
   <img src="https://img.shields.io/badge/Azure-6D4C41?style=for-the-badge&logo=microsoftazure&logoColor=F5E6D3" />
   <img src="https://img.shields.io/badge/AWS-8D6E63?style=for-the-badge&logo=amazonaws&logoColor=F5E6D3" />
-</td>
-</tr>
-<tr>
-<td width="22%"><b>⚙️ DevOps & IaC</b></td>
-<td width="78%">
   <img src="https://img.shields.io/badge/Terraform-6D4C41?style=for-the-badge&logo=terraform&logoColor=F5E6D3" />
   <img src="https://img.shields.io/badge/Docker-8D6E63?style=for-the-badge&logo=docker&logoColor=F5E6D3" />
   <img src="https://img.shields.io/badge/Kubernetes-6D4C41?style=for-the-badge&logo=kubernetes&logoColor=F5E6D3" />
   <img src="https://img.shields.io/badge/Ansible-8D6E63?style=for-the-badge&logo=ansible&logoColor=F5E6D3" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-6D4C41?style=for-the-badge&logo=githubactions&logoColor=F5E6D3" />
-  <img src="https://img.shields.io/badge/Azure_DevOps-8D6E63?style=for-the-badge&logo=azuredevops&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/Linux-6D4C41?style=for-the-badge&logo=linux&logoColor=F5E6D3" />
 </td>
 </tr>
 <tr>
-<td width="22%"><b>⚡ Power Platform</b></td>
-<td width="78%">
+<td width="24%"><b>⚡ Development and Automation</b></td>
+<td width="76%">
   <img src="https://img.shields.io/badge/Power_Apps-C69C6D?style=for-the-badge&logo=powerapps&logoColor=3E2723" />
-
-
-</div>
+  <img src="https://img.shields.io/badge/Power_Automate-C69C6D?style=for-the-badge&logo=powerautomate&logoColor=3E2723" />
+  <img src="https://img.shields.io/badge/Power_BI-C69C6D?style=for-the-badge&logo=powerbi&logoColor=3E2723" />
+  <img src="https://img.shields.io/badge/Dataverse-C69C6D?style=for-the-badge&logo=microsoft&logoColor=3E2723" />
+</td>
+</tr>
+<tr>
+<td width="24%"><b>⚙️ DevOps Ecosystem</b></td>
+<td width="76%">
+  <img src="https://img.shields.io/badge/Git-6D4C41?style=for-the-badge&logo=git&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/GitHub-8D6E63?style=for-the-badge&logo=github&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-6D4C41?style=for-the-badge&logo=githubactions&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/Azure_DevOps-8D6E63?style=for-the-badge&logo=azuredevops&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/ArgoCD-6D4C41?style=for-the-badge&logo=argo&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/Grafana-8D6E63?style=for-the-badge&logo=grafana&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/Prometheus-6D4C41?style=for-the-badge&logo=prometheus&logoColor=F5E6D3" />
+</td>
+</tr>
+<tr>
+<td width="24%"><b>💻 Programming</b></td>
+<td width="76%">
+  <img src="https://img.shields.io/badge/Python-6D4C41?style=for-the-badge&logo=python&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/Bash-8D6E63?style=for-the-badge&logo=gnubash&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/PowerShell-6D4C41?style=for-the-badge&logo=powershell&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/YAML-8D6E63?style=for-the-badge&logo=yaml&logoColor=F5E6D3" />
+  <img src="https://img.shields.io/badge/SQL-6D4C41?style=for-the-badge&logo=postgresql&logoColor=F5E6D3" />
+</td>
+</tr>
+</table>
