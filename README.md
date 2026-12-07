@@ -60,8 +60,6 @@ danielle = {
 ```
 
 ---
-
-## 
 ## 🪵 `$ ls Stack & compétences/`
 
 <table width="100%">
