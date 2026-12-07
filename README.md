@@ -192,5 +192,30 @@ Cluster Kubernetes personnel piloté en **GitOps** (ArgoCD), avec monitoring Pro
   <a href="https://www.credly.com/users/TON-PROFIL"><img src="https://img.shields.io/badge/Mes_badges_Credly-3E2723?style=for-the-badge&logo=credly&logoColor=F5E6D3" /></a>
 </p>
 </tr>
+
+
+## 📫 Me contacter
+
+<p align="center">
+  Je suis ouverte aux échanges sur le <b>DevOps</b>, le <b>Cloud</b> et la <b>Power Platform</b>.<br>
+  Une opportunité, une question, une idée de projet ? Écrivez-moi.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/danielle-kwekem-3a9512225"><img src="https://img.shields.io/badge/LinkedIn-3E2723?style=for-the-badge&logo=linkedin&logoColor=F5E6D3" /></a>
+  <a href="mailto:daniellekwekem271@gmail.com"><img src="https://img.shields.io/badge/Email-6D4C41?style=for-the-badge&logo=gmail&logoColor=F5E6D3" /></a>
+  <a href="https://danielledevops-lab.github.io/portfolio-cloud-devops/"><img src="https://img.shields.io/badge/Portfolio-C69C6D?style=for-the-badge&logo=vercel&logoColor=3E2723" /></a>
+</p>
+
+<p align="center">
+  <i>« Automatiser ce qui peut l'être, documenter ce qui compte. »</i>
+</p>
+
+<p align="center">
+  <sub>☕ Fait avec du café et beaucoup de <code>terraform apply</code></sub>
+</p>
+
+<!-- Pied de page -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:C69C6D,50:6D4C41,100:3E2723" />
 </table>
 
