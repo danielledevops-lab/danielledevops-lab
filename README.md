@@ -59,6 +59,7 @@ danielle = {
 }
 ```
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:3E2723,100:C69C6D" />
+
 ## 🪵 `$ ls Stack & compétences/`
 
 <table width="100%">
@@ -107,3 +108,4 @@ danielle = {
   <img src="https://img.shields.io/badge/SQL-8D6E63?style=for-the-badge&logo=postgresql&logoColor=F5E6D3" />
 </td>
 </tr>
+</table>
