@@ -1,25 +1,28 @@
 <div align="center">
 
-# Hey Everyone 👋, I'm Aditya Jaiswal
+# Salut tout le monde 👋,  je suis Danielle KWEKEM
 
-### DevOps & Cloud Engineer · Educator · DevOps Shack
+### DevOps Junior· Powerplatform · cloud arichectete
 
-<a href="https://www.youtube.com/@devopsshack">
-  <img src="https://img.shields.io/youtube/channel/subscribers/UC1XLb_DoX2eNWGKjkh2epwA?style=for-the-badge&logo=youtube&label=DevOps%20Shack&color=FF0000" alt="DevOps Shack YouTube subscribers" />
-</a>
-<a href="https://github.com/jaiswaladi246">
-  <img src="https://img.shields.io/github/followers/jaiswaladi246?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers" />
-</a>
-<a href="https://linkedin.com/in/adityajaiswal7">
-  <img src="https://img.shields.io/badge/LinkedIn-Aditya%20Jaiswal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://instagram.com/devopsshack">
-  <img src="https://img.shields.io/badge/Instagram-DevOpsShack-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+
+<p align="center">
+Building scalable web applications and exploring low-level systems.
+</p>
+
+
+<div align="center">
+
+<a href="https://my-cv-desktop.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=vercel"/>
 </a>
 
-<br><br>
+<a href="mailto:daniellekwekem271@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
+</a>
 
-<img src="https://komarev.com/ghpvc/?username=jaiswaladi246&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+<a href="https://www.linkedin.com/in/danielle-kwekem-3a9512225">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+</a>
 
 </div>
 
